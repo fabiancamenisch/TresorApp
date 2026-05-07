@@ -3,3 +3,4 @@ tresorbackend/target
 
 tresorfrontend/node_modules
 tresorfrontend/build
+tresorfrontend/.env
