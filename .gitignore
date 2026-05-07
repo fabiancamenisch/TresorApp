@@ -1,6 +1,8 @@
 tresorbackend/.idea
 tresorbackend/target
+tresorbackend/__MACOSX
 
 tresorfrontend/node_modules
 tresorfrontend/build
 tresorfrontend/.env
+tresorfrontend/__MACOSX
