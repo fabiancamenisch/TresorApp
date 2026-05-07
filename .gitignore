@@ -1,0 +1,5 @@
+tresorbackend/.idea
+tresorbackend/target
+
+tresorfrontend/node_modules
+tresorfrontend/build
